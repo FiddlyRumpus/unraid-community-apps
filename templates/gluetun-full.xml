@@ -29,6 +29,8 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
   <Icon-gray>https://raw.githubusercontent.com/FiddlyRumpus/unraid-community-apps/refs/heads/main/icons/gluetun-full/Icon-gray.png</Icon-gray>
   <Icon-white>https://raw.githubusercontent.com/FiddlyRumpus/unraid-community-apps/refs/heads/main/icons/gluetun-full/Icon-white.png</Icon-white>
   <Changes>
+###2026-12-14
+- Added ALLOW_API_WITHOUT_VPN (Commit a4350fa)
 ###2026-12-02
 - DNS_RESOLVERS_CHECK added (Commit ab2187b)
 - OpenVPN 2.6 removed, add 2.7 (Commit ca85590)
@@ -195,7 +197,8 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
   <!-- Found in Dockerfile, not documented in Wiki. Internal? -->
   <!-- <Config Name="Providers - Multihop Only" Target="MULTIHOP_ONLY" Default="no|yes" Mode="" Description="OPT: yes or no (USED BY: surfshark) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . https://github.com/qdm12/gluetun-wiki/tree/main/setup/providers/vpn-secure.md" Type="Variable" Display="always" Required="false" Mask="false"/> -->
   <Config Name="Providers - Premium Only" Target="PREMIUM_ONLY" Default="no|yes" Mode="" Description="OPT: yes or no (USED BY: vpn-secure) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . https://github.com/qdm12/gluetun-wiki/tree/main/setup/providers/vpn-secure.md" Type="Variable" Display="always" Required="false" Mask="false"/>
-
+  <Config Name="Providers - Allow API Without VPN" Target="ALLOW_API_WITHOUT_VPN" Default="off|on" Mode="" Description="OPT: When on, the provider requests https://serverlist.piaservers.net/vpninfo/servers/v7 through the restricted network client before the tunnel is up, and keeps the built-in port when the API still serves it, otherwise takes the highest port served. When off, no network call is made at all and the built-in ports are used. (USED BY: private-internet-access) . . . . . . . . . https://github.com/qdm12/gluetun-wiki/tree/main/setup/providers/private-internet-access.md" Type="Variable" Display="always" Required="true" Mask="false">off</Config>
+  
   <!-- Firewall options: https://github.com/qdm12/gluetun-wiki/blob/main/setup/options/firewall.md -->
   <Config Name="Firewall - VPN Input Ports" Target="FIREWALL_VPN_INPUT_PORTS" Default="" Mode="" Description="OPT: Comma separated list of ports to allow from the VPN server side (i.e. 1000,8080) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . https://github.com/qdm12/gluetun-wiki/blob/main/setup/options/firewall.md" Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="Firewall - Input Ports" Target="FIREWALL_INPUT_PORTS" Default="" Mode="" Description="OPT: Comma separated list of ports to allow through the default interface. This seems needed for Kubernetes sidecars. (i.e. 1000,8000) . https://github.com/qdm12/gluetun-wiki/blob/main/setup/options/firewall.md" Type="Variable" Display="advanced" Required="false" Mask="false"/>
