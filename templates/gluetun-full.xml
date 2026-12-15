@@ -9,11 +9,11 @@
   <Support>https://forums.unraid.net/topic/199320-support-fiddlyrumpus-gluetun-full</Support>
   <Project>https://github.com/passteque/gluetun</Project>
   <ReadMe>https://github.com/passteque/gluetun/blob/master/README.md</ReadMe>
-  <Overview>Gluetun - Lightweight swiss-army-knife-like VPN client to multiple VPN service providers.&#13;
+  <Overview>'Gluetun-Full' is an attempt to: include ALL of the published paths, ports, &amp;amp; variables available for Gluetun (set to their defaults) from the upstream project, repo, &amp;amp; wiki; to keep them ALL up-to-date as much as possible; and to include Gluetun-Wiki URLs for each config item; all presented in a useful template for the Unraid community.&#13;
 &#13;
-VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.&#13;
+Gluetun - Lightweight swiss-army-knife-like VPN client to multiple VPN service providers.&#13;
 &#13;
-'Gluetun-Full' is an attempt to: include ALL of the published paths, ports, &amp;amp; variables available for Gluetun (set to their defaults) from the upstream project, repo, &amp;amp; wiki; to keep them ALL up-to-date as much as possible; and to include Gluetun-Wiki URLs for each config item; all presented in a useful template for the Unraid community.</Overview>
+VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.</Overview>
   <Category>Network:VPN Network:Privacy Security:</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/FiddlyRumpus/unraid-community-apps/refs/heads/main/templates/gluetun-full.xml</TemplateURL>
